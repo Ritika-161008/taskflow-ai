@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="220" viewBox="0 0 410 220" fill="none">
+<defs>
+ <linearGradient id="cover" x1="76" y1="68" x2="280" y2="167" gradientUnits="userSpaceOnUse"><stop stop-color="#B09AFB"/><stop offset="1" stop-color="#7652D9"/></linearGradient>
+ <linearGradient id="paper" x1="140" y1="80" x2="240" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#DDD3FA"/></linearGradient>
+ <linearGradient id="card" x1="242" y1="28" x2="310" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#E8E0FF"/></linearGradient>
+ <filter id="shadow" x="30" y="60" width="320" height="160" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="195" cy="184" rx="133" ry="16" fill="#7755C5" opacity=".19" filter="url(#shadow)"/>
+<path d="M40 133c9-45 63-83 140-96 79-14 156 4 191 45" stroke="#AA93E9" stroke-width="1.2" stroke-dasharray="4 6" opacity=".65"/>
+<path d="m74 143 132-53 104 48-132 57-104-47Z" fill="#6945C6"/>
+<path d="m78 137 128-51 103 47-131 56-100-45Z" fill="#9F83F0"/>
+<path d="m84 136 121-47 98 45-125 51-94-43Z" fill="url(#paper)"/>
+<path d="m180 178 113-46m-110 50 114-47" stroke="#B8A5EC" stroke-width="1.4"/>
+<path d="m73 132 132-53 106 49-134 55-104-47Z" fill="#805DE0"/>
+<path d="m88 116 114-45 97 44-115 49-96-43Z" fill="#5832B1"/>
+<path d="m91 109 112-44 94 44-115 49-91-42Z" fill="#C9B8FA"/>
+<path d="m94 107 109-42 91 43-113 46-87-40Z" fill="url(#paper)"/>
+<path d="m185 147 102-41m-99 45 103-42" stroke="#B5A2E9" stroke-width="1.3"/>
+<path d="m84 104 116-46 98 45-117 49-97-44Z" fill="url(#cover)"/>
+<path d="m84 104 97 44 117-45v5l-117 49-97-45Z" fill="#7651D3"/>
+<path d="m106 101 89-35 77 35-90 37Z" stroke="#D6C9FF" stroke-width="1.6"/>
+<path d="m147 103 37-15 31 14-38 16Z" fill="#E5DCFF" opacity=".8"/>
+<path d="m160 103 17-7 17 7-17 8Z" fill="#B09AF5"/>
+<path d="m231 119 17-7v31l-8-3-9 9Z" fill="#F0BA73"/>
+<g transform="rotate(10 277 65)">
+ <rect x="242" y="30" width="67" height="72" rx="10" fill="#8B70D8" opacity=".22" transform="translate(3 5)"/>
+ <rect x="242" y="30" width="67" height="72" rx="10" fill="url(#card)" stroke="#C4B3F3"/>
+ <rect x="251" y="41" width="14" height="14" rx="4" fill="#A78BF5"/>
+ <path d="m254 48 3 3 5-6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M271 46h27m-27 5h19M252 65h45m-45 8h34m-34 8h40" stroke="#B19AEF" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<path d="m65 63 2.5 7.5L75 73l-7.5 2.5L65 83l-2.5-7.5L55 73l7.5-2.5L65 63Z" fill="#A589EE"/>
+<path d="m341 101 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" fill="#A589EE"/>
+<circle cx="100" cy="54" r="3" fill="#B39BF4"/><circle cx="329" cy="61" r="2.5" fill="#A88BEC"/>
+</svg>
